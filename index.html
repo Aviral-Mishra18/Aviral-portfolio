@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal portfolio</title>
+    <!-- Boxicons CDN for icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="styl.css" />
+</head>
+
+<body>
+    <!-- Navigation bar -->
+    <nav class="nav">
+        <ul class="nav-list">
+            <li class="active">
+                <i class="bx bx-home-alt"></i>
+                <span class="tooltip">Home</span>
+            </li>
+            <li>
+                <i class="bx bx-user"></i>
+                <span class="tooltip">About</span>
+            </li>
+            <li>
+                <i class="bx bx-message-detail"></i>
+                <span class="tooltip">Resume</span>
+            </li>
+            <li>
+                <i class="bx bx-briefcase-alt-2"></i>
+                <span class="tooltip">Portfolio</span>
+            </li>
+        </ul>
+        <!-- Theme toggle switch -->
+        <div class="theme-toggle" title="Toggle Dark/Light Mode">
+            <input type="checkbox" id="toggle-theme" style="display:none;" />
+            <label for="toggle-theme" class="toggle-label">
+                <i class="bx bx-moon"></i>
+                <i class="bx bx-sun"></i>
+            </label>
+        </div>
+    </nav>
+
+    <!-- Main container -->
+    <div class="container">
+        <div class="box">
+            <!-- Home Section -->
+            <section class="section home active">
+                <div class="home-info">
+                    <h3>Hello I'am</h3>
+                    <h1 id="typed-name">Aviral Mishra</h1>
+                    <h3><span id="typed-role"></span></h3>
+                    <p class="desc">
+                        I craft meaningful connections between clients and teams, ensuring every project moves with
+                        clarity,
+                        collaboration, and purpose. By blending strategy with communication, I drive engagement that
+                        fuels
+                        growth, builds lasting partnerships, and strengthens the company’s culture of innovation.
+                    </p>
+                    <div class="btn-sci">
+                        <a href="#" class="btn">Download CV</a>
+                        <div class="sci">
+                            <a href="#" aria-label="Github">
+                                <i class="bx bxl-github"></i>
+                                <span class="tooltip">Github</span>
+                            </a>
+                            <a href="#" aria-label="Linkedin">
+                                <i class="bx bxl-linkedin"></i>
+                                <span class="tooltip">Linkedin</span>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="bx bxl-twitter"></i>
+                                <span class="tooltip">Twitter</span>
+                            </a>
+                            <a href="#" aria-label="Youtube">
+                                <i class="bx bxl-youtube"></i>
+                                <span class="tooltip">Youtube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-wrapper">
+                    <div class="img-box home-img">
+                        <img src="Images/2431799.jpg" alt="Aviral Mishra" />
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="section about">
+                <div class="img-wrapper">
+                    <div class="img-box about-img">
+                        <img src="Images/2431799.jpg" alt="About Aviral Mishra" />
+                    </div>
+                </div>
+                <div class="about-info">
+                    <h2 class="title">About Me</h2>
+                    <h3>Engagement Manager</h3>
+                    <p class="desc">
+                        Passionate about building bridges between clients and teams, I specialize in engagement
+                        management,
+                        ensuring projects are delivered with clarity and collaboration.
+                    </p>
+                    <a href="#" class="btn">View More</a>
+                </div>
+            </section>
+
+            <!-- Resume Section -->
+            <section class="section resume">
+                <h2 class="title">Resume</h2>
+                <div class="tab-box">
+                    <div class="tab-list resume-list active">
+                        <h3>Experience</h3>
+                    </div>
+                    <div class="tab-list resume-list">
+                        <h3>Skills</h3>
+                    </div>
+                    <div class="tab-list resume-list">
+                        <h3>Education</h3>
+                    </div>
+                </div>
+                <div class="tab-wrapper">
+                    <!-- Experience Tab -->
+                    <div class="tab-grid resume-box experience active">
+                        <div class="tab-item resume-item">
+                            <h4>2025-Present</h4>
+                            <h4>Engagement Manager</h4>
+                            <h4>Catalyst Crew</h4>
+                            <p>
+                                Spearheaded engagement strategies to enhance client and stakeholder relationships.<br />
+                                Coordinated with cross-functional teams to ensure timely project delivery and alignment
+                                with
+                                organizational goals.<br />
+                                Facilitated communication, onboarding, and community-building initiatives to strengthen
+                                collaboration and retention.<br />
+                                Contributed to business growth by building long-term partnerships and driving engagement
+                                metrics.
+                            </p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <h4>2025</h4>
+                            <h4>Frontend Developer</h4>
+                            <p>
+                                Designed and developed interactive, responsive, and accessible user interfaces. Skilled
+                                in
+                                React.js, JavaScript, HTML, CSS, and Tailwind CSS with experience in optimizing
+                                performance
+                                and ensuring cross-browser compatibility.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Skills Tab -->
+                    <div class="tab-grid resume-box skills">
+                        <div class="tab-item resume-item">
+                            <i class="bx bxl-html5"></i>
+                            <p>HTML5</p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <i class="bx bxl-css3"></i>
+                            <p>CSS3</p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <i class="bx bxl-javascript"></i>
+                            <p>JavaScript</p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <i class="bx bxl-bootstrap"></i>
+                            <p>Bootstrap</p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <i class="bx bxl-python"></i>
+                            <p>Python</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Tab -->
+                    <div class="tab-grid resume-box education">
+                        <div class="tab-item resume-item">
+                            <h4>2024</h4>
+                            <h4>Certified C++ Bootcamp</h4>
+                            <h4>Online Course Platform</h4>
+                            <p>
+                                Successfully completed a Certified C++ Bootcamp, covering fundamentals to advanced
+                                concepts
+                                including Object-Oriented Programming, Data Structures, Algorithms, and Standard
+                                Template
+                                Library (STL). Built multiple hands-on projects and problem-solving exercises.
+                            </p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <h4>2024-2025</h4>
+                            <h4>Completed Web Development</h4>
+                            <h4>Online Course</h4>
+                            <p>
+                                I have Successfully completed a comprehensive Web Development course, mastering HTML,
+                                css,javascript, and React.js to build responsive and dynamic web application.
+                            </p>
+                        </div>
+                        <div class="tab-item resume-item">
+                            <h4>2024-2027</h4>
+                            <h4>Bachelor of Computer Application</h4>
+                            <h4>PSIT College of Higher Education</h4>
+                            <p>
+                                pursuing a Bachelors of Computer Application degree at PSIT College of Higher
+                                Educationa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio Section -->
+            <section class="section portfolio">
+                <h2 class="title">Portfolio</h2>
+                <div class="tab-box">
+                    <div class="tab-list portfolio-list active">
+                        <h3>My Work</h3>
+                    </div>
+                    <div class="tab-list portfolio-list">
+                        <h3>My Service</h3>
+                    </div>
+                </div>
+                <div class="tab-wrapper">
+                    <!-- Work Tab -->
+                    <div class="tab-grid portfolio-box work active">
+                        <div class="tab-item portfolio-item">
+                            <div class="work-img">
+                                <img src="port3.img.jpg" alt="Frontend Project" />
+                            </div>
+                            <div class="work-info">
+                                <h4>Frontend Project</h4>
+                                <p>
+
+                                </p>
+                                <div class="tech-used">
+                                    <p>HTML5, CSS3, JavaScript</p>
+                                </div>
+                                <div class="portfolio-icon work-icon">
+                                    <a href="#" aria-label="Preview Project">
+                                        <i class="bx bx-arrow-left"></i>
+                                        <span class="tooltip">Preview</span>
+                                    </a>
+                                    <a href="#" aria-label="Github Repository">
+                                        <i class="bx bxl-github"></i>
+                                        <span class="tooltip">Github Repository</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-item portfolio-item">
+                            <div class="work-img">
+                                <img src="port2 img.jpg" alt="Full Stack Project" />
+                            </div>
+                            <div class="work-info">
+                                <h4>Full Stack Project</h4>
+                                <p>
+
+                                </p>
+                                <div class="tech-used">
+                                    <p>React.js, Tailwind CSS</p>
+                                </div>
+                                <div class="portfolio-icon work-icon">
+                                    <a href="#" aria-label="Preview Project">
+                                        <i class="bx bx-arrow-left"></i>
+                                        <span class="tooltip">Preview</span>
+                                    </a>
+                                    <a href="#" aria-label="Github Repository">
+                                        <i class="bx bxl-github"></i>
+                                        <span class="tooltip">Github Repository</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Tab -->
+                    <div class="tab-grid portfolio-box service">
+                        <div class="tab-item portfolio-item">
+                            <div class="portfolio-icon service-icon">
+                                <i class="bx bx-code-alt icon"></i>
+                                <a href="#" aria-label="Back"><i class="bx bx-arrow-back"></i></a>
+                            </div>
+                            <h4>Web Development</h4>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime voluptatum minima eius
+                                nobis
+                                sunt quae voluptatibus modi molestiae illum.
+                            </p>
+                        </div>
+                        <div class="tab-item portfolio-item">
+                            <div class="portfolio-icon service-icon">
+                                <i class="bx bx-palette icon"></i>
+                                <a href="#" aria-label="Back"><i class="bx bx-arrow-back"></i></a>
+                            </div>
+                            <h4>Graphic Design</h4>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime voluptatum minima eius
+                                nobis
+                                sunt quae voluptatibus modi molestiae illum.
+                            </p>
+                        </div>
+                        <div class="tab-item portfolio-item">
+                            <div class="portfolio-icon service-icon">
+                                <i class="bx bx-brush icon"></i>
+                                <a href="#" aria-label="Back"><i class="bx bx-arrow-back"></i></a>
+                            </div>
+                            <h4>UI/UX Design</h4>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime voluptatum minima eius
+                                nobis
+                                sunt quae voluptatibus modi molestiae illum.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="section contact">
+                <h2 class="title">Contact</h2>
+                <div class="contact-wrapper">
+                    <form action="#" class="contact-form">
+                        <h3>Let's Work Together!</h3>
+                        <div class="field-box">
+                            <input type="text" placeholder="Full Name" required />
+                            <input type="email" placeholder="E-mail" required />
+                            <input type="tel" placeholder="Phone Number" required />
+                            <input type="text" placeholder="Email Subject" required />
+                            <textarea placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="contact-btn">
+                            <button type="submit" class="btn">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Link to external JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
